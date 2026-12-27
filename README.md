@@ -1,7 +1,7 @@
 Hello there 👋, I'm Alex Roui
 ========================================================================================================================================
 
-Senior Software Engineer | Full-Stack • Systems • AI
+AI Harness Engineer | Full-Stack • Systems • AI
 -------------------
 
 I build scalable systems, optimize real-world platforms, and integrate AI where it actually delivers value.
